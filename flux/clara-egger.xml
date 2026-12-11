@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Clara Egger, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Clara Egger ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/clara-egger.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Clara Egger : 19 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/clara-egger/#programme</link><guid isPermaLink="false">prop-clara-egger-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Institutions et démocratie (3), Énergie et environnement (2), Europe et politique étrangère (2), Dette et finances publiques (2), Retraites (2), Autres thèmes émergents (1), Défense (1), Éducation et enseignement supérieur (1), Immigration et intégration (1), Outre-mer (1), Santé et protection sociale (1), Sécurité et justice (1), Fonction publique et services publics (1)</description></item>
+<item><title>[Programme] Clara Egger : 1 proposition ajoutée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/clara-egger/programme/institutions-democratie/</link><guid isPermaLink="false">prop-clara-egger-2026-10-17</guid><pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate><description>Institutions et démocratie (1)</description></item>
+<item><title>[Programme] Clara Egger : 2 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/clara-egger/programme/institutions-democratie/</link><guid isPermaLink="false">prop-clara-egger-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Institutions et démocratie (2)</description></item>
+<item><title>[Candidature] Clara Egger : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/clara-egger/#statut</link><guid isPermaLink="false">statut-st-clara-egger-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-04-19</description></item>
+</channel>
+</rss>

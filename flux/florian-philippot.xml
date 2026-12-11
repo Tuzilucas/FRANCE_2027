@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Florian Philippot, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Florian Philippot ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/florian-philippot.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Florian Philippot : 79 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/florian-philippot/#programme</link><guid isPermaLink="false">prop-florian-philippot-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Santé et protection sociale (12), Sécurité et justice (10), Immigration et intégration (7), Éducation et enseignement supérieur (6), Énergie et environnement (6), Agriculture et alimentation (5), Europe et politique étrangère (4), Institutions et démocratie (4), Numérique, recherche et innovation (4), Outre-mer (4), Défense (3), Famille et politique démographique (3), Transports et infrastructures (3), Autres thèmes émergents (2), Dette et finances publiques (2), Industrie, réindustrialisation et souveraineté (2), Économie, entreprises et compétitivité (1), Retraites (1)</description></item>
+<item><title>[Candidature] Florian Philippot : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/florian-philippot/#statut</link><guid isPermaLink="false">statut-st-florian-philippot-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-05-09</description></item>
+</channel>
+</rss>

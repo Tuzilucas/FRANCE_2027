@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/FRANCE_2027/_next/static/chunks/0lzyi8sq2qqtw.js"
+4:"/FRANCE_2027/_next/static/chunks/053tra961j33b.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/FRANCE_2027/_next/static/chunks/3arvlbx3ov3ao.js"
+c:I[77289,["$3","$4","$b"],"ShareSite"]
+d:I[97367,["$3","$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"mb-6 sm:mb-8","children":[null,["$","span",null,{"aria-hidden":"true","className":"mb-4 block h-1 w-12 bg-brand"}],["$","h1",null,{"className":"display text-[2.4rem] tracking-[-0.02em] text-ink sm:text-[3.6rem]","children":"Faire connaître le site"}],["$","div",null,{"className":"mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-muted","children":["$","p",null,{"children":"Le site vit du bouche-à-oreille : pas de publicité, pas de compte à créer. Choisissez un texte, puis partagez-le où vous voulez."}]}],"$undefined"]}],["$","$Lc",null,{"siteUrl":"https://tuzilucas.github.io/FRANCE_2027/","imageUrl":"/FRANCE_2027/presse/fiche-pieces-a-l-appui.png"}]],[["$","script","script-0",{"src":"/FRANCE_2027/_next/static/chunks/3arvlbx3ov3ao.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+1:[["children",{"s":"partager","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Faire connaître le site · Pièces à l’appui"}],["$","meta","1",{"name":"description","content":"Partager Pièces à l’appui en un geste : textes de présentation prêts à copier, boutons WhatsApp, Facebook, X, LinkedIn, et image pour Instagram."}],["$","meta","2",{"name":"keywords","content":"présidentielle 2027,candidats présidentielle 2027,programmes présidentielle 2027,comparateur programmes,sondages présidentielle 2027,élection présidentielle"}],["$","meta","3",{"name":"robots","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","4",{"rel":"canonical","href":"https://tuzilucas.github.io/FRANCE_2027/partager/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://tuzilucas.github.io/FRANCE_2027/flux/tout.xml"}],["$","meta","6",{"property":"og:title","content":"Faire connaître le site · Pièces à l’appui"}],["$","meta","7",{"property":"og:description","content":"Partager Pièces à l’appui en un geste : textes de présentation prêts à copier, boutons WhatsApp, Facebook, X, LinkedIn, et image pour Instagram."}],["$","meta","8",{"property":"og:site_name","content":"Pièces à l’appui"}],["$","meta","9",{"property":"og:locale","content":"fr_FR"}],["$","meta","10",{"property":"og:image","content":"https://tuzilucas.github.io/FRANCE_2027/opengraph-image.png?opengraph-image.19uqc2_dhx6r9.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Faire connaître le site · Pièces à l’appui"}],["$","meta","17",{"name":"twitter:description","content":"Partager Pièces à l’appui en un geste : textes de présentation prêts à copier, boutons WhatsApp, Facebook, X, LinkedIn, et image pour Instagram."}],["$","meta","18",{"name":"twitter:image","content":"https://tuzilucas.github.io/FRANCE_2027/opengraph-image.png?opengraph-image.19uqc2_dhx6r9.png"}],["$","meta","19",{"name":"twitter:image:type","content":"image/png"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/FRANCE_2027/icon.svg?icon.058i0czr5qp22.svg","sizes":"any","type":"image/svg+xml"}],["$","link","23",{"rel":"apple-touch-icon","href":"/FRANCE_2027/apple-icon.png?apple-icon.0y_pfoaiz8agi.png","sizes":"180x180","type":"image/png"}],["$","$L15","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"a":"$@17","u":"$@18","b":"V6q1gKXgEXIc-wRp85KCW"}
+f:null
+18:true
+9:300
+9:C
+17:0
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

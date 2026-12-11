@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Karim Bouamrane, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Karim Bouamrane ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/karim-bouamrane.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Karim Bouamrane : 3 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/karim-bouamrane/#programme</link><guid isPermaLink="false">prop-karim-bouamrane-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Défense (1), Emploi et salaires (1), Énergie et environnement (1)</description></item>
+<item><title>[Candidature] Karim Bouamrane : Candidature retirée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/karim-bouamrane/#statut</link><guid isPermaLink="false">statut-st-karim-bouamrane-retrait</guid><pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate><description>à compter du 2026-12-03</description></item>
+<item><title>[Programme] Karim Bouamrane : 1 proposition ajoutée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/karim-bouamrane/programme/economie-entreprises/</link><guid isPermaLink="false">prop-karim-bouamrane-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Économie, entreprises et compétitivité (1)</description></item>
+<item><title>[Candidature] Karim Bouamrane : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/karim-bouamrane/#statut</link><guid isPermaLink="false">statut-st-karim-bouamrane-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-06-09</description></item>
+</channel>
+</rss>

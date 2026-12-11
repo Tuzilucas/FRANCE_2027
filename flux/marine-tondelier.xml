@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Marine Tondelier, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Marine Tondelier ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/marine-tondelier.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Marine Tondelier : 559 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/marine-tondelier/#programme</link><guid isPermaLink="false">prop-marine-tondelier-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Europe et politique étrangère (78), Santé et protection sociale (62), Sécurité et justice (56), Énergie et environnement (47), Institutions et démocratie (44), Éducation et enseignement supérieur (31), Autres thèmes émergents (28), Emploi et salaires (28), Agriculture et alimentation (26), Numérique, recherche et innovation (23), Logement et urbanisme (19), Économie, entreprises et compétitivité (16), Transports et infrastructures (14), Défense (13), Famille et politique démographique (11), Industrie, réindustrialisation et souveraineté (11), Outre-mer (11), Pouvoir d'achat et fiscalité (10), Fonction publique et services publics (10), Immigration et intégration (9), Retraites (7), Dette et finances publiques (5)</description></item>
+<item><title>[Candidature] Marine Tondelier : Candidature investie par un parti</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/marine-tondelier/#statut</link><guid isPermaLink="false">statut-st-tondelier-designee</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2025-12-01</description></item>
+</channel>
+</rss>

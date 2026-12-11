@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/FRANCE_2027/_next/static/chunks/0lzyi8sq2qqtw.js"
+4:"/FRANCE_2027/_next/static/chunks/053tra961j33b.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"$Sreact.suspense"
+c:"/FRANCE_2027/_next/static/chunks/1ti_da-i91q2m.js"
+d:"/FRANCE_2027/_next/static/chunks/08l7_int76d39.js"
+e:I[86275,["$3","$4","$c","$d"],"SearchFallback"]
+f:I[86275,["$3","$4","$c","$d"],"SearchResults"]
+10:I[97367,["$3","$4"],"OutletBoundary"]
+13:"ViewportBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(/[?&]q=[^&]/.test(location.search))window.__searchIndex=fetch(\"/FRANCE_2027/data/search-index.json\").then(function(r){if(!r.ok)throw new Error(r.status);return r.text()});"}}],["$","header",null,{"className":"mb-6 sm:mb-8","children":[null,["$","span",null,{"aria-hidden":"true","className":"mb-4 block h-1 w-12 bg-brand"}],["$","h1",null,{"className":"display text-[2.4rem] tracking-[-0.02em] text-ink sm:text-[3.6rem]","children":"Recherche"}],["$","div",null,{"className":"mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-muted","children":["$","p",null,{"children":"Un nom, un thème, une mesure : la recherche couvre tout le site et pardonne les accents oubliés et les petites fautes de frappe."}]}],"$undefined"]}],["$","$b",null,{"fallback":["$","$Le",null,{}],"children":["$","$Lf",null,{}]}]],[["$","script","script-0",{"src":"/FRANCE_2027/_next/static/chunks/1ti_da-i91q2m.js","async":true}],["$","script","script-1",{"src":"/FRANCE_2027/_next/static/chunks/08l7_int76d39.js","async":true}]],["$","$L10",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+1:[["children",{"s":"recherche","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Recherche · Pièces à l’appui"}],["$","meta","1",{"name":"description","content":"Rechercher un candidat, une proposition, un sondage, une procédure ou un terme du glossaire sur Pièces à l’appui."}],["$","meta","2",{"name":"keywords","content":"présidentielle 2027,candidats présidentielle 2027,programmes présidentielle 2027,comparateur programmes,sondages présidentielle 2027,élection présidentielle"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://tuzilucas.github.io/FRANCE_2027/recherche/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://tuzilucas.github.io/FRANCE_2027/flux/tout.xml"}],["$","meta","6",{"property":"og:title","content":"Recherche · Pièces à l’appui"}],["$","meta","7",{"property":"og:description","content":"Rechercher un candidat, une proposition, un sondage, une procédure ou un terme du glossaire sur Pièces à l’appui."}],["$","meta","8",{"property":"og:site_name","content":"Pièces à l’appui"}],["$","meta","9",{"property":"og:locale","content":"fr_FR"}],["$","meta","10",{"property":"og:image","content":"https://tuzilucas.github.io/FRANCE_2027/opengraph-image.png?opengraph-image.19uqc2_dhx6r9.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Recherche · Pièces à l’appui"}],["$","meta","17",{"name":"twitter:description","content":"Rechercher un candidat, une proposition, un sondage, une procédure ou un terme du glossaire sur Pièces à l’appui."}],["$","meta","18",{"name":"twitter:image","content":"https://tuzilucas.github.io/FRANCE_2027/opengraph-image.png?opengraph-image.19uqc2_dhx6r9.png"}],["$","meta","19",{"name":"twitter:image:type","content":"image/png"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/FRANCE_2027/icon.svg?icon.058i0czr5qp22.svg","sizes":"any","type":"image/svg+xml"}],["$","link","23",{"rel":"apple-touch-icon","href":"/FRANCE_2027/apple-icon.png?apple-icon.0y_pfoaiz8agi.png","sizes":"180x180","type":"image/png"}],["$","$L17","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"a":"$@19","u":"$@1a","b":"V6q1gKXgEXIc-wRp85KCW"}
+11:null
+1a:true
+9:300
+9:C
+19:0
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"

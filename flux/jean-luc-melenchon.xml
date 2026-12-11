@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Jean-Luc Mélenchon, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Jean-Luc Mélenchon ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/jean-luc-melenchon.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Justice] Jean-Luc Mélenchon : Affaire de la diffamation envers un ancien journaliste du Monde (publication Facebook, 2018)</title><link>https://tuzilucas.github.io/FRANCE_2027/justice/#n-affaire-melenchon-diffamation-facebook-2018</link><guid isPermaLink="false">justice-n-ev-melenchon-facebook-2018-appel</guid><pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate><description>Condamnation en appel (étape du 2022-06-29)</description></item>
+<item><title>[Programme] Jean-Luc Mélenchon : 136 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/jean-luc-melenchon/#programme</link><guid isPermaLink="false">prop-jean-luc-melenchon-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Logement et urbanisme (21), Transports et infrastructures (16), Santé et protection sociale (12), Industrie, réindustrialisation et souveraineté (11), Éducation et enseignement supérieur (10), Institutions et démocratie (10), Autres thèmes émergents (9), Fonction publique et services publics (9), Économie, entreprises et compétitivité (8), Énergie et environnement (8), Agriculture et alimentation (6), Emploi et salaires (4), Pouvoir d'achat et fiscalité (4), Numérique, recherche et innovation (3), Sécurité et justice (3), Europe et politique étrangère (1), Retraites (1)</description></item>
+<item><title>[Justice] Jean-Luc Mélenchon : Affaire de la diffamation envers un ancien journaliste du Monde (billet de blog, 2016)</title><link>https://tuzilucas.github.io/FRANCE_2027/justice/#k-affaire-melenchon-diffamation-journaliste</link><guid isPermaLink="false">justice-k-ev-melenchon-diffamation-journaliste-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Condamnation en première instance (étape du 2021-09-24)</description></item>
+<item><title>[Justice] Jean-Luc Mélenchon : Affaire de la perquisition au siège de La France insoumise (octobre 2018)</title><link>https://tuzilucas.github.io/FRANCE_2027/justice/#k-affaire-melenchon-perquisition-lfi</link><guid isPermaLink="false">justice-k-ev-melenchon-perquisition-lfi-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Condamnation en première instance (étape du 2019-12-09)</description></item>
+<item><title>[Candidature] Jean-Luc Mélenchon : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/jean-luc-melenchon/#statut</link><guid isPermaLink="false">statut-st-melenchon-annonce</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-05-03</description></item>
+</channel>
+</rss>

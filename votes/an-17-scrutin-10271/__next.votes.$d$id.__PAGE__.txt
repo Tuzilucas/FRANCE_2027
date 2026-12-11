@@ -1,0 +1,300 @@
+2:"$Sreact.fragment"
+3:"/FRANCE_2027/_next/static/chunks/0lzyi8sq2qqtw.js"
+4:"/FRANCE_2027/_next/static/chunks/053tra961j33b.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:I[22016,["$3","$4"],""]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+e:T684a,TEXTE ADOPTÉ n° 384
+
+« Petite loi »
+
+__
+
+ASSEMBLÉE NATIONALE
+
+CONSTITUTION DU 4 OCTOBRE 1958
+
+DIX-SEPTIÈME LÉGISLATURE
+
+2 décembre 2026
+
+proPOSITION DE LOI
+
+créant un ordre national des audioprothésistes,
+
+ADOPTÉE PAR L’ASSEMBLÉE NATIONALE
+EN premiÈre lecture
+
+L’Assemblée nationale a adopté la proposition de loi dont la teneur suit :
+
+Voir les numéros : 983 et 3498.
+
+– 1 –
+
+Article 1er
+
+Le chapitre Ier du titre VI du livre III de la quatrième partie du code de la santé publique est complété par des articles L. 4361‑12 à L. 4361‑20 ainsi rédigés :
+
+« Art. L. 4361‑12. – Il est institué un ordre national des audioprothésistes groupant obligatoirement tous les audioprothésistes habilités à exercer leur profession en France.
+
+« L’ordre national des audioprothésistes veille au maintien des principes d’éthique, de moralité et de compétence indispensables à l’exercice de la profession d’audioprothésiste. Il contribue à promouvoir la santé publique et la qualité des soins.
+
+« Un décret en Conseil d’État, pris après avis du conseil national de l’ordre des audioprothésistes, détermine les règles du code de déontologie des audioprothésistes. Ce code énonce les droits et les devoirs des audioprothésistes dans leurs rapports avec les membres de la profession, avec les patients et avec les membres des autres professions de la santé.
+
+« L’ordre national des audioprothésistes veille à l’observation, par tous ses membres, de leurs devoirs professionnels ainsi que des règles édictées par le code de déontologie.
+
+« Il assure la défense de l’honneur et de l’indépendance de la profession d’audioprothésiste.
+
+« Il peut créer ou subventionner les œuvres intéressant la profession ainsi que les œuvres d’entraide au bénéfice de ses membres et de leurs ayants droit.
+
+« II peut être consulté par le ministre chargé de la santé, notamment sur les questions relatives à l’exercice de la profession d’audioprothésiste.
+
+« Il accomplit sa mission par l’intermédiaire des conseils régionaux ou interrégionaux et du conseil national de l’ordre.
+
+« Toute personne qui siège au conseil national ou dans un conseil régional ou interrégional de l’ordre et qui détient un intérêt direct ou indirect de nature à affecter son impartialité dans une affaire soumise à ce conseil en informe le président dès qu’elle en a connaissance. Lorsque le président est lui-même concerné, il en informe le conseil. La personne intéressée s’abstient de participer à l’instruction, aux débats, à la délibération et au vote.
+
+« L’abstention est mentionnée au procès-verbal de la séance. Lorsque le président est tenu de s’abstenir, la présidence est assurée, pour l’examen de l’affaire, par son suppléant ou, à défaut, par un membre désigné par le conseil parmi les membres qui ne sont pas tenus de s’abstenir.
+
+« Art. L. 4361‑13. – Le conseil national de l’ordre des audioprothésistes est composé de membres élus parmi les audioprothésistes inscrits à titre libéral et parmi les audioprothésistes inscrits à titre salarié, qui remplissent les conditions définies au cinquième alinéa de l’article L. 4361‑2. Le ministre chargé de la santé est représenté au conseil national avec voix consultative.
+
+« Le conseil national de l’ordre des audioprothésistes comprend une chambre disciplinaire nationale, composée de membres élus par le conseil national et par les conseils régionaux et interrégionaux de l’ordre.
+
+« Cette chambre est saisie en appel des décisions des chambres disciplinaires de première instance.
+
+« Lorsque les litiges concernent les relations entre des professionnels et des usagers, la chambre disciplinaire s’adjoint deux représentants des usagers désignés par le ministre chargé de la santé.
+
+« Art. L. 4361‑14. – Le conseil national de l’ordre remplit, sur le plan national, les attributions générales de l’ordre définies à l’article L. 4361‑12.
+
+« Il fixe, appelle et recouvre la cotisation qui doit être réglée au cours du premier trimestre de l’année civile en cours par chaque personne physique ou morale inscrite au tableau. Il détermine également les quotités de cette cotisation qui sont attribuées respectivement à l’échelon national et à l’échelon régional, en précisant la part consacrée au fonctionnement des chambres disciplinaires.
+
+« Le conseil national gère les biens de l’ordre, définit une politique immobilière et contrôle sa mise en œuvre.
+
+« Le conseil national contrôle la gestion budgétaire et comptable des conseils régionaux et interrégionaux. Ceux‑ci l’informent avant la création de tout organisme dépendant d’eux. Les conseils régionaux et interrégionaux rendent compte au conseil national de la gestion de ces organismes. Le conseil national reçoit de ces conseils leurs documents budgétaires et comptables et peut leur demander tout autre document qu’il juge nécessaire. Les modalités de son contrôle sont déterminées par un règlement de trésorerie élaboré par le conseil national et applicable à l’ensemble des instances ordinales.
+
+« Le conseil national verse aux conseils régionaux et interrégionaux une somme destinée à assurer une harmonisation de leurs charges.
+
+« Un commissaire aux comptes certifie annuellement les comptes combinés au niveau national des conseils de l’ordre.
+
+« Le conseil national peut, en raison de difficultés de fonctionnement liées aux effectifs de la profession ou à une insuffisance d’élus ordinaux, décider, par une délibération en séance plénière, le regroupement de conseils régionaux ou interrégionaux.
+
+« Le conseil national autorise son président à ester en justice.
+
+« Il peut, devant toutes les juridictions, exercer les droits réservés à la partie civile relativement aux faits portant un préjudice direct ou indirect à l’intérêt collectif de la profession d’audioprothésiste, notamment en cas de menaces proférées ou de violences commises à l’encontre d’une personne en raison de son appartenance à cette profession.
+
+« Art. L. 4361‑15. – Dans chaque région, un conseil régional ou interrégional de l’ordre des audioprothésistes assure les fonctions de représentation de la profession.
+
+« Il organise des actions d’évaluation des pratiques des professionnels et y participe, en liaison avec le conseil national de l’ordre et avec la Haute Autorité de santé. Dans ce cadre, le conseil régional a recours à des professionnels habilités à cet effet par le conseil national de l’ordre sur proposition de la Haute Autorité de santé.
+
+« Par dérogation au premier alinéa :
+
+« 1° Un conseil interrégional et une chambre disciplinaire de première instance de l’ordre des audioprothésistes d’Île-de-France-Antilles-Guyane-La Réunion-Mayotte sont compétents pour les audioprothésistes exerçant en Île-de-France, en Guadeloupe, en Guyane, à la Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy et à Saint-Martin ;
+
+« 2° Un conseil interrégional et une chambre disciplinaire de première instance de l’ordre des audioprothésistes de Bretagne-Saint-Pierre-et-Miquelon sont compétents pour les audioprothésistes exerçant en Bretagne et à Saint-Pierre-et-Miquelon ;
+
+« 3° Un conseil interrégional et une chambre disciplinaire de première instance de l’ordre des audioprothésistes de Provence-Alpes-Côte d’Azur-Corse sont compétents pour les audioprothésistes exerçant en Provence-Alpes-Côte d’Azur et en Corse.
+
+« Le conseil régional ou interrégional comprend une chambre disciplinaire de première instance, présidée par un magistrat de l’ordre administratif.
+
+« La chambre disciplinaire de première instance siège auprès du conseil régional ou interrégional de l’ordre dont elle dépend. Elle comprend des assesseurs titulaires et un nombre égal d’assesseurs suppléants. Les assesseurs sont de nationalité française.
+
+« La chambre disciplinaire de première instance est composée d’un nombre d’audioprothésistes fixé par voie réglementaire. Elle comprend des membres élus par le conseil régional ou interrégional de l’ordre auquel elle est rattachée ainsi que des membres des autres conseils régionaux et interrégionaux de l’ordre.
+
+« Lorsque les litiges concernent les relations entre des professionnels et des usagers, la chambre disciplinaire de première instance s’adjoint deux représentants des usagers désignés par le ministre chargé de la santé.
+
+« Art. L. 4361‑16. – I. – Le conseil régional ou interrégional, placé sous le contrôle du conseil national, remplit, sur le plan régional, les attributions générales de l’ordre définies à l’article L. 4361‑12. Son siège est situé dans le département où l’agence régionale de santé a son siège, sauf décision contraire du conseil national. Le siège des conseils interrégionaux est déterminé par le conseil national.
+
+« Il est consulté par le directeur général de l’agence régionale de santé sur les questions et les projets relevant de ses compétences.
+
+« Il statue sur les inscriptions au tableau de l’ordre. Le directeur général de l’agence régionale de santé ainsi que le parquet du tribunal judiciaire ont un droit d’accès permanent au tableau du conseil régional ou interrégional de l’ordre et peuvent en obtenir copie. La liste des professionnels inscrits à ce tableau est portée à la connaissance du public dans des conditions fixées par décret.
+
+« En aucun cas le conseil régional ou interrégional n’a à connaître ni des actes, ni des attitudes, ni des opinions politiques ou religieuses des membres de l’ordre.
+
+« Il diffuse les règles de bonnes pratiques auprès des professionnels.
+
+« Il peut décider la suspension temporaire du droit d’exercer, en cas d’infirmité du professionnel ou d’état pathologique rendant dangereux l’exercice de sa profession, ainsi que la suspension temporaire, totale ou partielle, du droit d’exercer, en cas d’insuffisance professionnelle rendant dangereux l’exercice de sa profession. Le conseil peut, dans les cas prévus au présent alinéa, statuer en formation restreinte.
+
+« Il autorise son président à ester en justice, à accepter les dons et legs à l’ordre, à transiger ou compromettre, à consentir les aliénations ou les hypothèques et à contracter les emprunts.
+
+« Il peut, devant toutes les juridictions, exercer les droits réservés à la partie civile relativement aux faits portant un préjudice direct ou indirect à l’intérêt collectif de la profession d’audioprothésiste, notamment en cas de menaces proférées ou de violences commises à l’encontre d’une personne en raison de son appartenance à cette profession.
+
+« Les délibérations du conseil régional ou interrégional ne sont pas publiques.
+
+« Pour l’exercice de sa mission de défense de l’indépendance professionnelle, le conseil régional peut, par une demande motivée, requérir de tout audioprothésiste inscrit à son tableau la communication des seules clauses des contrats et des avenants qu’il détient et qui sont nécessaires à la vérification du respect de cette indépendance. L’audioprothésiste transmet ces clauses dans le délai déterminé par la demande, qui ne peut être inférieur à un mois à compter de la réception de celle-ci.
+
+« Tout audioprothésiste inscrit au tableau peut soumettre au même conseil, pour observations et avant sa signature, les clauses d’un projet de contrat ou d’avenant qui concernent son indépendance professionnelle.
+
+« Les transmissions prévues aux dixième et avant-dernier alinéas du présent I s’effectuent par un moyen sécurisé et excluent les données permettant d’identifier les patients. Les personnes qui en prennent connaissance pour le compte du conseil régional sont tenues au secret professionnel dans les conditions prévues aux articles 226‑13 et 226‑14 du code pénal.
+
+« II. – Les décisions du conseil régional ou interrégional peuvent faire l’objet d’un appel devant le conseil national dans un délai de trente jours à compter de leur notification. Le conseil national peut déléguer ses pouvoirs à une formation restreinte, qui se prononce en son nom.
+
+« III. – Le conseil régional ou interrégional est composé de membres titulaires et d’un nombre égal de membres suppléants, élus par les membres audioprothésistes inscrits au tableau de l’ordre dans le ressort du conseil et remplissant les conditions prévues au cinquième alinéa de l’article L. 4361‑2.
+
+« Les conseillers nationaux participent en outre, avec voix consultative, aux délibérations du conseil régional ou interrégional dont ils sont issus.
+
+« IV. – Lorsque, par leur fait, les membres d’un conseil régional ou interrégional mettent celui‑ci dans l’impossibilité de fonctionner, le directeur général de l’agence régionale de santé de la région dans laquelle le conseil a son siège, sur proposition du conseil national de l’ordre, peut, par arrêté, prononcer la dissolution du conseil régional ou interrégional. En cas de dissolution du conseil régional ou interrégional ou en cas de démission de tous ses membres, le directeur général de l’agence régionale de santé nomme, sur proposition du conseil national de l’ordre, une délégation de trois à cinq membres, en fonction du nombre de membres du conseil dissous. Jusqu’à l’élection d’un nouveau conseil, organisée sans délai par le conseil national, cette délégation assure la gestion des affaires courantes ainsi que les fonctions qui sont exercées par le conseil en application du sixième alinéa du I du présent article.
+
+« En cas de démission de la majorité des membres de cette délégation, celle‑ci est dissoute de plein droit et, jusqu’à l’entrée en fonction du nouveau conseil, ses fonctions sont dévolues au conseil national.
+
+« Art. L. 4361‑17. – Lorsqu’il apparaît, après son élection, qu’un élu d’un conseil de l’ordre ou d’une chambre disciplinaire a fait l’objet, avant ou après son élection, d’une des sanctions mentionnées aux 3° et 4° de l’article L. 4124‑6 du présent code ainsi qu’à l’article L. 145‑5‑2 du code de la sécurité sociale, il est déclaré démissionnaire d’office.
+
+« Cette démission lui est notifiée :
+
+« 1° Par le président du conseil, de la chambre disciplinaire ou de la section des assurances sociales dont il est membre ;
+
+« 2° Lorsque l’élu concerné préside le conseil régional ou interrégional, par le président du conseil national ;
+
+« 3° Lorsque l’élu concerné préside le conseil national, par un vice‑président de ce conseil.
+
+« Art. L. 4361‑18. – Lorsqu’un membre de l’ordre vient à cesser ses fonctions pour quelque cause que ce soit, il est immédiatement remplacé par un suppléant. À défaut de suppléant, il est procédé à une élection complémentaire visant à pourvoir le siège vacant à compter de la constatation de la vacance de poste. Dans ce cas, la durée de fonction du membre ainsi élu est celle qui restait à courir jusqu’à la date à laquelle aurait expiré le mandat de celui qu’il remplace. Le membre ainsi élu est du même sexe que celui qu’il remplace.
+
+« Art. L. 4361‑19. – Les membres des conseils de l’ordre des audioprothésistes sont élus au scrutin binominal majoritaire à un tour. Chaque binôme est composé de candidats de sexe différent. Dans le cas où le conseil de l’ordre comprend un nombre impair de membres, est considéré comme élu le membre du dernier binôme élu tiré au sort.
+
+« Les suppléants élus sont du même sexe que le membre qu’ils suppléent.
+
+« L’élection des conseils est acquise à la majorité des membres présents ou ayant voté par correspondance ou par voie électronique. L’élection du président et du bureau de chaque conseil est acquise à la majorité des membres présents.
+
+« Un décret en Conseil d’État détermine les modalités d’application du présent article et définit la composition des différents conseils et des chambres disciplinaires de l’ordre des audioprothésistes, compte tenu du nombre d’audioprothésistes inscrits au dernier tableau publié, ainsi que la durée et la périodicité de renouvellement des mandats de leurs membres, leurs règles de fonctionnement et les principes régissant les élections à ces instances.
+
+« Les modalités de vote par voie électronique sont déterminées après avis de la Commission nationale de l’informatique et des libertés.
+
+« Un règlement électoral établi par le conseil national de l’ordre détermine les modalités des élections aux conseils et aux chambres disciplinaires.
+
+« Art. L. 4361‑20 (nouveau). – Les articles L. 4112‑1, L. 4112‑3 à L. 4112‑6, L. 4113‑5, L. 4113‑9 à L. 4113‑14, L. 4122‑1‑1, L. 4122‑1‑2, L. 4122‑2‑1, L. 4122‑2‑2, L. 4122‑3, L. 4123‑2, L. 4124‑1 à L. 4124‑3, L. 4124‑5, L. 4124‑6, L. 4124‑6‑1, L. 4124‑8, L. 4125‑1 à L. 4125‑5, L. 4125‑7, L. 4125‑8, L. 4126‑1 à L. 4126‑6 et L. 4132‑6 ainsi que les II à V de l’article L. 4124‑7 sont applicables aux audioprothésistes.
+
+« Pour l’application de ces articles, les attributions des conseils départementaux sont exercées par les conseils régionaux ou interrégionaux de l’ordre des audioprothésistes. »
+
+Article 2
+
+Le code de la santé publique est ainsi modifié :
+
+1° L’article L. 4361‑1 est ainsi modifié :
+
+a) (nouveau) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé :
+
+« Les décisions professionnelles relatives aux actes mentionnés au deuxième alinéa relèvent de l’audioprothésiste qui les accomplit. Il les prend, quel que soit son mode d’exercice, au regard des besoins du patient et dans le respect de la prescription médicale. Nul ne peut lui imposer une décision fondée sur un objectif commercial ou financier au détriment de l’intérêt du patient ou de la qualité de la prise en charge de ce dernier. Lorsque l’audioprothésiste exerce à titre salarié, sa rémunération ne peut comporter aucune prime ou commission ou aucun autre avantage dont l’attribution ou le montant est fonction de la marque ou du fabricant des prothèses auditives délivrées par lui ou dans l’établissement où il exerce ou de la classe à laquelle elles appartiennent sur la liste prévue à l’article L. 165‑1 du code de la sécurité sociale. » ;
+
+b) Sont ajoutés deux alinéas ainsi rédigés :
+
+« L’audioprothésiste inscrit au dossier du patient, pour chaque acte mentionné au deuxième alinéa du présent article qu’il accomplit, la nature et la date de l’acte ainsi que son nom, son prénom et, lorsqu’il lui a été attribué, son identifiant dans le répertoire sectoriel de référence des personnes physiques mentionné à l’article L. 1470‑4. Le patient est informé de l’identité et de la qualité du professionnel qui accomplit l’acte.
+
+« La définition des actes de l’audioprothésiste et les conditions de l’appareillage de ses patients sont précisées par un décret en Conseil d’État pris après avis de l’Académie nationale de médecine. » ;
+
+2° Avant le dernier alinéa de l’article L. 4361‑2, sont insérés deux alinéas ainsi rédigés :
+
+« Sous réserve de l’article L. 4361‑9, nul ne peut exercer la profession d’audioprothésiste s’il n’a pas satisfait à l’obligation prévue au premier alinéa du présent article et s’il n’est pas inscrit au tableau de l’ordre des audioprothésistes. Un audioprothésiste ne peut être inscrit que sur une seule liste régionale ou interrégionale.
+
+« La liste rendue publique en application de l’article L. 4361‑16 indique, pour chaque audioprothésiste inscrit, ses nom et prénom, son identifiant dans le répertoire sectoriel de référence des personnes physiques mentionné à l’article L. 1470‑4, lorsqu’il lui a été attribué, ainsi que l’adresse professionnelle des lieux d’exercice déclarés où il reçoit des patients. Le décret prévu à l’article L. 4361‑16 précise les modalités de mise à jour de ces informations, notamment à partir de ce répertoire. » ;
+
+3° (Supprimé)
+
+4° L’article L. 4361‑9 est ainsi modifié :
+
+a) À la première phrase du troisième alinéa, après le mot : « préalable », sont insérés les mots : « au conseil régional ou interrégional de l’ordre territorialement compétent, » ;
+
+b) Le cinquième alinéa est ainsi modifié :
+
+– la première phrase est ainsi rédigée : « Le conseil régional ou interrégional de l’ordre territorialement compétent vérifie les qualifications professionnelles du prestataire. » ;
+
+– à la seconde phrase, les mots : « les qualifications du prestataire » sont remplacés par les mots : « ces qualifications » et les mots : « l’autorité compétente » sont remplacés par les mots : « le conseil régional ou interrégional de l’ordre » ;
+
+5° Le premier alinéa de l’article L. 4361‑11 est complété par les mots : « , pris après avis du conseil national de l’ordre des audioprothésistes » ;
+
+6° (nouveau) Après le mot : « masseur-kinésithérapeute », la fin de l’article L. 4022‑3 est ainsi rédigée : « , de pédicure-podologue et d’audioprothésiste. »
+
+Article 2 bis (nouveau)
+
+I. – À titre expérimental, pour une durée de quatre ans à compter de la publication du décret mentionné au II, l’audioprothésiste peut, dans les établissements mentionnés au I de l’article L. 313‑12 du code de l’action sociale et des familles, procéder à l’appareillage, au sens de l’article L. 4361‑1 du code de la santé publique, des personnes hébergées dans ces établissements, par dérogation à l’article L. 4361‑6 du même code et aux interdictions du colportage et des ventes itinérantes prévues à l’article L. 4361‑7 dudit code. L’expérimentation est menée dans des établissements volontaires situés dans les régions désignées en application du II du présent article.
+
+II. – Un décret précise les modalités de mise en œuvre de l’expérimentation, notamment les conditions techniques de réalisation des actes, les conditions de participation des établissements et les modalités d’évaluation. Les régions participant à l’expérimentation, dans la limite de trois, sont désignées par arrêté du ministre chargé de la santé.
+
+III. – Au plus tard six mois avant le terme de l’expérimentation, le Gouvernement remet au Parlement un rapport d’évaluation portant notamment sur l’opportunité de sa généralisation.
+
+Article 3
+
+Le code de la sécurité sociale est ainsi modifié :
+
+1° L’article L. 145‑5‑1 est ainsi modifié :
+
+a) Après la première occurrence du mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , des audioprothésistes » ;
+
+b) Après la deuxième occurrence du mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , à une section de la chambre disciplinaire de première instance des audioprothésistes » ;
+
+c) Après la troisième occurrence du mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , du conseil national de l’ordre des audioprothésistes » ;
+
+d) Après la dernière occurrence du mot : « masseurs‑kinésithérapeutes” », sont insérés les mots : « , “section des assurances sociales du conseil national de l’ordre des audioprothésistes” » ;
+
+2° Au premier alinéa de l’article L. 145‑5‑2, après le mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , du conseil national de l’ordre des audioprothésistes » ;
+
+3° Au premier alinéa de l’article L. 145‑5‑3, après le mot : « infirmiers », sont insérés les mots : « et du conseil régional ou national de l’ordre des audioprothésistes » ;
+
+4° À l’article L. 145‑5‑4, après le mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , de l’ordre des audioprothésistes » ;
+
+5° À l’article L. 145‑5‑5, après le mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , de l’ordre des audioprothésistes » ;
+
+6° L’article L. 145‑7‑1 est ainsi modifié :
+
+a) À la première phrase du premier alinéa, après le mot : « infirmiers, », sont insérés les mots : « de l’ordre des audioprothésistes, » ;
+
+b) À la première phrase du troisième alinéa, après le mot : « infirmiers, », sont insérés les mots : « de l’ordre des audioprothésistes, » ;
+
+7° L’article L. 145‑7‑4 est ainsi modifié :
+
+a) À la première phrase du premier alinéa, après le mot : « infirmiers », sont insérés les mots : « , de l’ordre des audioprothésistes » ;
+
+b) Au deuxième alinéa, après le mot : « publique », sont insérés les mots : « , celles de président ou de président suppléant de la section des assurances sociales du conseil national de l’ordre des audioprothésistes avec celles prévues à l’article L. 4361‑12 du même code » ;
+
+8° À l’article L. 145‑9‑1, après le mot : « masseurs‑kinésithérapeutes », sont insérés les mots : « , de l’ordre des audioprothésistes » ;
+
+9° À l’article L. 145‑9‑2, après le mot : « masseurs‑kinésithérapeutes, », sont insérés les mots : « le président de la section des assurances sociales de la chambre disciplinaire de première instance et le président de la section des assurances sociales du conseil national de l’ordre des audioprothésistes ».
+
+Article 4 (nouveau)
+
+L’article 3 de l’ordonnance n° 2021‑961 du 19 juillet 2021 relative à la certification périodique de certains professionnels de santé est complété par un alinéa ainsi rédigé :
+
+« Par dérogation au premier alinéa du présent article, l’obligation prévue au I de l’article L. 4022‑2 du code de la santé publique s’applique aux audioprothésistes à compter de la publication du premier arrêté portant approbation du référentiel de certification périodique de cette profession, défini à l’article L. 4022‑7 du même code. »
+
+Délibéré en séance publique, à Paris, le 2 décembre 2026.
+
+La Présidente,
+
+Signé : Yaël BRAUN-PIVETc:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"space-y-6","children":[["$","nav",null,{"aria-label":"Fil d’Ariane","className":"mb-3 text-sm text-muted","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://tuzilucas.github.io/FRANCE_2027/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Votes au Parlement\",\"item\":\"https://tuzilucas.github.io/FRANCE_2027/votes/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Scrutin n° 10271\"}]}"}}],["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","Accueil-0",{"className":"inline-flex items-center gap-1.5","children":[null,["$","$Ld",null,{"prefetch":false,"href":"/","children":"Accueil"}]]}],["$","li","Votes au Parlement-1",{"className":"inline-flex items-center gap-1.5","children":[["$","span",null,{"aria-hidden":"true","children":"›"}],["$","$Ld",null,{"prefetch":false,"href":"/votes/","children":"Votes au Parlement"}]]}],["$","li","Scrutin n° 10271-2",{"className":"inline-flex items-center gap-1.5","children":[["$","span",null,{"aria-hidden":"true","children":"›"}],["$","span",null,{"aria-current":"page","children":"Scrutin n° 10271"}]]}]]}]]}],["$","header",null,{"children":[["$","p",null,{"className":"text-sm text-muted","children":["Assemblée nationale · ","17",["$","sup",null,{"children":"e"}]," législature · scrutin n° ",10271," · ",["$","time",null,{"dateTime":"2026-12-02","children":"2 décembre 2026"}]," ·"," ","Proposition de loi"]}],["$","h1",null,{"className":"mt-1 text-2xl font-bold tracking-tight text-navy-dark first-letter:uppercase sm:text-3xl","children":"l'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)."}],["$","p",null,{"className":"mt-3 flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"rounded-sm px-3 py-0.5 text-sm font-semibold border border-status-border bg-status-bg text-status","children":"Adopté"}],["$","span",null,{"className":"text-muted first-letter:uppercase","children":"l'Assemblée nationale a adopté"}]]}],["$","p",null,{"className":"mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm","children":[["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/17/scrutins/10271","rel":"noopener noreferrer external","target":"_blank","children":["Page officielle du scrutin ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/17/dossiers/ordre_national_audioprothesistes","rel":"noopener noreferrer external","target":"_blank","children":["Page officielle du texte ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0384.pdf","rel":"noopener noreferrer external","target":"_blank","children":["PDF officiel ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}],["$","div",null,{"className":"rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6 ","children":[null,["$","details",null,{"className":"","children":[["$","summary",null,{"className":"cursor-pointer font-medium text-navy","children":"Texte officiel complet"}],["$","p",null,{"className":"mt-2 text-xs text-muted","children":["Texte repris tel quel depuis"," ",["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0384.html","rel":"noopener noreferrer external","target":"_blank","children":"la version officielle publiée par l’Assemblée nationale"}]," (PIONANR5L17BTA0384)",", récupéré le"," ",["$","time",null,{"dateTime":"2026-12-10T13:03:02.410Z","children":"10 décembre 2026 à 14:03"}],"."]}],["$","div",null,{"className":"mt-3 max-h-[70vh] overflow-y-auto rounded-xl border border-line bg-paper/60 p-4 text-sm leading-relaxed whitespace-pre-line","children":"$e"}]]}]]}],"$Lf","$L10",null,"$L11"]}],null,"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"an-17-scrutin-10271","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"votes","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Scrutin n° 10271 : proposition de loi portant création d'un ordre national des audioprothésistes · Pièces à l’appui"}],["$","meta","1",{"name":"description","content":"Assemblée nationale, 2 décembre 2026 : vote sur l'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture). Résultat : l'Assemblée nationale a adopté (114 pour, 29 contre). Position de chaque groupe politique et sources officielles."}],["$","meta","2",{"name":"keywords","content":"présidentielle 2027,candidats présidentielle 2027,programmes présidentielle 2027,comparateur programmes,sondages présidentielle 2027,élection présidentielle"}],["$","meta","3",{"name":"robots","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","4",{"rel":"canonical","href":"https://tuzilucas.github.io/FRANCE_2027/votes/an-17-scrutin-10271/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://tuzilucas.github.io/FRANCE_2027/flux/tout.xml"}],["$","meta","6",{"property":"og:title","content":"Scrutin n° 10271 : proposition de loi portant création d'un ordre national des audioprothésistes · Pièces à l’appui"}],["$","meta","7",{"property":"og:description","content":"Assemblée nationale, 2 décembre 2026 : vote sur l'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture). Résultat : l'Assemblée nationale a adopté (114 pour, 29 contre). Position de chaque groupe politique et sources officielles."}],["$","meta","8",{"property":"og:site_name","content":"Pièces à l’appui"}],["$","meta","9",{"property":"og:locale","content":"fr_FR"}],["$","meta","10",{"property":"og:image","content":"https://tuzilucas.github.io/FRANCE_2027/opengraph-image.png?opengraph-image.19uqc2_dhx6r9.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Scrutin n° 10271 : proposition de loi portant création d'un ordre national des audioprothésistes · Pièces à l’appui"}],["$","meta","17",{"name":"twitter:description","content":"Assemblée nationale, 2 décembre 2026 : vote sur l'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture). Résultat : l'Assemblée nationale a adopté (114 pour, 29 contre). Position de chaque groupe politique et sources officielles."}],["$","meta","18",{"name":"twitter:image","content":"https://tuzilucas.github.io/FRANCE_2027/opengraph-image.png?opengraph-image.19uqc2_dhx6r9.png"}],["$","meta","19",{"name":"twitter:image:type","content":"image/png"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/FRANCE_2027/icon.svg?icon.058i0czr5qp22.svg","sizes":"any","type":"image/svg+xml"}],["$","link","23",{"rel":"apple-touch-icon","href":"/FRANCE_2027/apple-icon.png?apple-icon.0y_pfoaiz8agi.png","sizes":"180x180","type":"image/png"}],["$","$L19","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"V6q1gKXgEXIc-wRp85KCW"}
+2b:I[97367,["$3","$4"],"OutletBoundary"]
+f:["$","div",null,{"className":"rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6 ","children":[["$","h2",null,{"className":"mb-3 text-lg font-semibold tracking-tight text-navy-dark","children":"Résultat officiel"}],["$","dl",null,{"className":"grid grid-cols-2 gap-x-4 gap-y-2 text-sm tabular-nums sm:grid-cols-4","children":[["$","div","Votants",{"children":[["$","dt",null,{"className":"text-muted","children":"Votants"}],["$","dd",null,{"className":"text-lg font-semibold","children":"148"}]]}],["$","div","Suffrages exprimés",{"children":[["$","dt",null,{"className":"text-muted","children":"Suffrages exprimés"}],["$","dd",null,{"className":"text-lg font-semibold","children":"143"}]]}],["$","div","Majorité requise",{"children":[["$","dt",null,{"className":"text-muted","children":"Majorité requise"}],["$","dd",null,{"className":"text-lg font-semibold","children":"72"}]]}],["$","div","Pour",{"children":[["$","dt",null,{"className":"text-muted","children":"Pour"}],["$","dd",null,{"className":"text-lg font-semibold","children":"114"}]]}],["$","div","Contre",{"children":[["$","dt",null,{"className":"text-muted","children":"Contre"}],["$","dd",null,{"className":"text-lg font-semibold","children":"29"}]]}],["$","div","Abstentions",{"children":[["$","dt",null,{"className":"text-muted","children":"Abstentions"}],["$","dd",null,{"className":"text-lg font-semibold","children":"5"}]]}],["$","div","Non-votants",{"children":[["$","dt",null,{"className":"text-muted","children":"Non-votants"}],["$","dd",null,{"className":"text-lg font-semibold","children":"2"}]]}]]}],["$","p",null,{"className":"mt-2 text-xs text-muted","children":["scrutin public ordinaire"," · Majorité absolue des suffrages exprimés",". « Non-votants » : députés comptés officiellement comme ne prenant pas part au vote (par exemple la présidence de séance). Les absents ne sont comptés nulle part."]}]]}]
+10:["$","div",null,{"className":"rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6 ","children":[["$","h2",null,{"className":"mb-3 text-lg font-semibold tracking-tight text-navy-dark","children":"Décompte par groupe"}],["$","div",null,{"className":"table-scroll -mx-1 px-1","children":["$","table",null,{"className":"w-full sm:min-w-[34rem] border-collapse text-sm","children":[["$","caption",null,{"className":"sr-only","children":"Ventilation officielle par groupe, scrutin n° 10271"}],["$","thead",null,{"children":["$","tr",null,{"className":"border-b border-line text-left text-xs text-muted","children":[["$","th",null,{"scope":"col","className":"py-1.5 pr-2 font-medium","children":"Groupe"}],["$","th",null,{"scope":"col","className":"px-2 py-1.5 text-right font-medium","children":"Pour"}],["$","th",null,{"scope":"col","className":"px-2 py-1.5 text-right font-medium","children":"Contre"}],["$","th",null,{"scope":"col","className":"px-2 py-1.5 text-right font-medium","children":[["$","span",null,{"className":"sm:hidden","children":"Abst."}],["$","span",null,{"className":"hidden sm:inline","children":"Abstention"}]]}],["$","th",null,{"scope":"col","className":"hidden px-2 py-1.5 text-right font-medium sm:table-cell","children":"Non-votants"}],["$","th",null,{"scope":"col","className":"hidden px-2 py-1.5 text-right font-medium sm:table-cell","children":"Membres"}]]}]}],["$","tbody",null,{"children":[["$","tr","an-po845425",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Droite Républicaine","className":"no-underline sm:hidden","children":"DR"}],["$","span",null,{"className":"hidden sm:inline","children":["Droite Républicaine",["$","span",null,{"className":"text-muted","children":[" (","DR",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"12"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"46"}]]}],["$","tr","an-po845439",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Écologiste et Social","className":"no-underline sm:hidden","children":"ECOS"}],["$","span",null,{"className":"hidden sm:inline","children":["Écologiste et Social",["$","span",null,{"className":"text-muted","children":[" (","ECOS",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"2"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"7"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"2"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"39"}]]}],["$","tr","an-po845407",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Ensemble pour la République","className":"no-underline sm:hidden","children":"EPR"}],["$","span",null,{"className":"hidden sm:inline","children":["Ensemble pour la République",["$","span",null,{"className":"text-muted","children":[" (","EPR",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"16"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"2"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"1"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"1"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"90"}]]}],["$","tr","an-po845514",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Gauche Démocrate et Républicaine","className":"no-underline sm:hidden","children":"GDR"}],"$L1d"]}],"$L1e","$L1f","$L20","$L21","$L22"]}],"$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]]}]}]]}]
+11:["$","div",null,{"className":"rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6 ","children":[["$","h2",null,{"className":"mb-2 text-lg font-semibold tracking-tight text-navy-dark","children":"Sources"}],null,["$","ul",null,{"className":"space-y-2 text-sm","aria-label":"Sources","children":[["$","li","https://www.assemblee-nationale.fr/dyn/17/scrutins/10271-0",{"className":"trace-rule text-muted","children":[["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/17/scrutins/10271","rel":"noopener noreferrer external","target":"_blank","className":"font-semibold","children":"Assemblée nationale, scrutin public n° 10271 du 2026-12-02"}]," ",["$","span",null,{"className":"whitespace-nowrap","children":["— ","Assemblée nationale"]}],[", ",["$","time",null,{"dateTime":"2026-12-02","children":"2 décembre 2026"}]],null,null,null,null]}],["$","li","https://data.assemblee-nationale.fr/travaux-parlementaires/votes-1",{"className":"trace-rule text-muted","children":[["$","a",null,{"href":"https://data.assemblee-nationale.fr/travaux-parlementaires/votes","rel":"noopener noreferrer external","target":"_blank","className":"font-semibold","children":"Scrutins de la 17e législature (données ouvertes)"}]," ",["$","span",null,{"className":"whitespace-nowrap","children":["— ","Assemblée nationale"]}],null,null,["$","span",null,{"className":"ref ml-1 text-ink","children":[" ","json/VTANR5L17V10271.json"]}],null,null]}],["$","li","https://www.assemblee-nationale.fr/dyn/17/dossiers/ordre_national_audioprothesistes-2",{"className":"trace-rule text-muted","children":[["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/17/dossiers/ordre_national_audioprothesistes","rel":"noopener noreferrer external","target":"_blank","className":"font-semibold","children":"Assemblée nationale, dossier législatif DLR5L17N51549"}]," ",["$","span",null,{"className":"whitespace-nowrap","children":["— ","Assemblée nationale"]}],null,null,null,null,null]}],["$","li","https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0384.html-3",{"className":"trace-rule text-muted","children":[["$","a",null,{"href":"https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0384.html","rel":"noopener noreferrer external","target":"_blank","className":"font-semibold","children":"Assemblée nationale, texte adopté PIONANR5L17BTA0384"}]," ",["$","span",null,{"className":"whitespace-nowrap","children":["— ","Assemblée nationale"]}],[", ",["$","time",null,{"dateTime":"2026-12-02","children":"2 décembre 2026"}]],null,null,null,null]}]]}]]}]
+12:["$","$L2b",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+1c:true
+9:300
+1d:["$","span",null,{"className":"hidden sm:inline","children":["Gauche Démocrate et Républicaine",["$","span",null,{"className":"text-muted","children":[" (","GDR",")"]}]]}]
+1e:["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}]
+1f:["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"4"}]
+20:["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}]
+21:["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}]
+22:["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"17"}]
+23:["$","tr","an-po845470",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Horizons & Indépendants","className":"no-underline sm:hidden","children":"HOR"}],["$","span",null,{"className":"hidden sm:inline","children":["Horizons & Indépendants",["$","span",null,{"className":"text-muted","children":[" (","HOR",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"15"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"35"}]]}]
+24:["$","tr","an-po845413",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"La France insoumise - Nouveau Front Populaire","className":"no-underline sm:hidden","children":"LFI-NFP"}],["$","span",null,{"className":"hidden sm:inline","children":["La France insoumise - Nouveau Front Populaire",["$","span",null,{"className":"text-muted","children":[" (","LFI-NFP",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"15"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"70"}]]}]
+25:["$","tr","an-po845454",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Les Démocrates","className":"no-underline sm:hidden","children":"DEM"}],["$","span",null,{"className":"hidden sm:inline","children":["Les Démocrates",["$","span",null,{"className":"text-muted","children":[" (","DEM",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"2"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"2"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"37"}]]}]
+26:["$","tr","an-po845485",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Libertés, Indépendants, Outre-mer et Territoires","className":"no-underline sm:hidden","children":"LIOT"}],["$","span",null,{"className":"hidden sm:inline","children":["Libertés, Indépendants, Outre-mer et Territoires",["$","span",null,{"className":"text-muted","children":[" (","LIOT",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"6"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"24"}]]}]
+27:["$","tr","an-po840056",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Non inscrit","className":"no-underline sm:hidden","children":"NI"}],["$","span",null,{"className":"hidden sm:inline","children":["Non inscrit",["$","span",null,{"className":"text-muted","children":[" (","NI",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"3"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"1"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"12"}]]}]
+28:["$","tr","an-po845401",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Rassemblement National","className":"no-underline sm:hidden","children":"RN"}],["$","span",null,{"className":"hidden sm:inline","children":["Rassemblement National",["$","span",null,{"className":"text-muted","children":[" (","RN",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"45"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"1"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"120"}]]}]
+29:["$","tr","an-po845419",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Socialistes et apparentés","className":"no-underline sm:hidden","children":"SOC"}],["$","span",null,{"className":"hidden sm:inline","children":["Socialistes et apparentés",["$","span",null,{"className":"text-muted","children":[" (","SOC",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"10"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"67"}]]}]
+2a:["$","tr","an-po872880",{"className":"border-b border-line/60 ","children":[["$","th",null,{"scope":"row","className":"py-1.5 pr-2 text-left font-normal","children":[["$","abbr",null,{"title":"Union des droites pour la République","className":"no-underline sm:hidden","children":"UDR"}],["$","span",null,{"className":"hidden sm:inline","children":["Union des droites pour la République",["$","span",null,{"className":"text-muted","children":[" (","UDR",")"]}]]}]]}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"3"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"px-2 py-1.5 text-right tabular-nums","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right tabular-nums sm:table-cell","children":"0"}],["$","td",null,{"className":"hidden px-2 py-1.5 text-right text-muted tabular-nums sm:table-cell","children":"17"}]]}]
+2c:null
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+13:"$undefined"
