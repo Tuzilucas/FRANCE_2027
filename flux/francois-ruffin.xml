@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : François Ruffin, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de François Ruffin ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/francois-ruffin.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] François Ruffin : 30 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/francois-ruffin/#programme</link><guid isPermaLink="false">prop-francois-ruffin-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Éducation et enseignement supérieur (3), Industrie, réindustrialisation et souveraineté (3), Logement et urbanisme (3), Agriculture et alimentation (2), Autres thèmes émergents (2), Dette et finances publiques (2), Institutions et démocratie (2), Numérique, recherche et innovation (2), Pouvoir d'achat et fiscalité (2), Santé et protection sociale (2), Transports et infrastructures (2), Économie, entreprises et compétitivité (1), Emploi et salaires (1), Énergie et environnement (1), Sécurité et justice (1), Fonction publique et services publics (1)</description></item>
+<item><title>[Candidature] François Ruffin : Candidature retirée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/francois-ruffin/#statut</link><guid isPermaLink="false">statut-st-ruffin-retrait</guid><pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate><description>à compter du 2026-11-21</description></item>
+<item><title>[Programme] François Ruffin : 4 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/francois-ruffin/#programme</link><guid isPermaLink="false">prop-francois-ruffin-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Emploi et salaires (2), Institutions et démocratie (2)</description></item>
+<item><title>[Candidature] François Ruffin : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/francois-ruffin/#statut</link><guid isPermaLink="false">statut-st-ruffin-annonce</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-05-12</description></item>
+</channel>
+</rss>

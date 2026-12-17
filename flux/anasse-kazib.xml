@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Anasse Kazib, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Anasse Kazib ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/anasse-kazib.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Anasse Kazib : 23 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/anasse-kazib/#programme</link><guid isPermaLink="false">prop-anasse-kazib-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Emploi et salaires (4), Économie, entreprises et compétitivité (3), Sécurité et justice (3), Défense (2), Éducation et enseignement supérieur (2), Institutions et démocratie (2), Logement et urbanisme (2), Énergie et environnement (1), Immigration et intégration (1), Retraites (1), Santé et protection sociale (1), Fonction publique et services publics (1)</description></item>
+<item><title>[Candidature] Anasse Kazib : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/anasse-kazib/#statut</link><guid isPermaLink="false">statut-st-anasse-kazib-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-06-01</description></item>
+<item><title>[Justice] Anasse Kazib : Poursuites pour apologie du terrorisme (messages du 7 octobre 2023)</title><link>https://tuzilucas.github.io/FRANCE_2027/justice/#k-affaire-kazib-apologie</link><guid isPermaLink="false">justice-k-ev-kazib-apologie-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Renvoi devant une juridiction (étape du 2026-06-25)</description></item>
+</channel>
+</rss>

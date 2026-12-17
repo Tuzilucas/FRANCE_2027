@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Bernard Cazeneuve, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Bernard Cazeneuve ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/bernard-cazeneuve.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Bernard Cazeneuve : 33 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/bernard-cazeneuve/#programme</link><guid isPermaLink="false">prop-bernard-cazeneuve-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Éducation et enseignement supérieur (4), Sécurité et justice (4), Institutions et démocratie (3), Numérique, recherche et innovation (3), Retraites (3), Défense (2), Économie, entreprises et compétitivité (2), Emploi et salaires (2), Énergie et environnement (2), Europe et politique étrangère (2), Santé et protection sociale (2), Famille et politique démographique (1), Industrie, réindustrialisation et souveraineté (1), Logement et urbanisme (1), Pouvoir d'achat et fiscalité (1)</description></item>
+<item><title>[Programme] Bernard Cazeneuve : 5 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/bernard-cazeneuve/#programme</link><guid isPermaLink="false">prop-bernard-cazeneuve-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Dette et finances publiques (1), Industrie, réindustrialisation et souveraineté (1), Institutions et démocratie (1), Santé et protection sociale (1), Fonction publique et services publics (1)</description></item>
+<item><title>[Candidature] Bernard Cazeneuve : Candidature envisagée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/bernard-cazeneuve/#statut</link><guid isPermaLink="false">statut-st-bernard-cazeneuve-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-04-28</description></item>
+</channel>
+</rss>

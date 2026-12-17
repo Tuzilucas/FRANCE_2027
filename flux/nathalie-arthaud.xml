@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Nathalie Arthaud, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Nathalie Arthaud ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/nathalie-arthaud.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Nathalie Arthaud : 3 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/nathalie-arthaud/#programme</link><guid isPermaLink="false">prop-nathalie-arthaud-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Emploi et salaires (1), Pouvoir d'achat et fiscalité (1), Santé et protection sociale (1)</description></item>
+<item><title>[Programme] Nathalie Arthaud : 9 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/nathalie-arthaud/#programme</link><guid isPermaLink="false">prop-nathalie-arthaud-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Emploi et salaires (4), Économie, entreprises et compétitivité (3), Immigration et intégration (1), Retraites (1)</description></item>
+<item><title>[Candidature] Nathalie Arthaud : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/nathalie-arthaud/#statut</link><guid isPermaLink="false">statut-st-nathalie-arthaud-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2025-12-01</description></item>
+</channel>
+</rss>
