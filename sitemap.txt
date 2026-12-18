@@ -940,6 +940,9 @@ https://tuzilucas.github.io/FRANCE_2027/candidats/marine-tondelier/programme/fam
 https://tuzilucas.github.io/FRANCE_2027/candidats/marine-tondelier/programme/immigration-integration/
 https://tuzilucas.github.io/FRANCE_2027/candidats/marine-tondelier/programme/outre-mer/
 https://tuzilucas.github.io/FRANCE_2027/candidats/marine-tondelier/programme/defense/
+https://tuzilucas.github.io/FRANCE_2027/sondages/h2-ifop-fiducial-2026-12-16/
+https://tuzilucas.github.io/FRANCE_2027/sondages/j2-yougov-huffpost-2026-12/
+https://tuzilucas.github.io/FRANCE_2027/sondages/g2-opinionway-cnews-2026-12-15/
 https://tuzilucas.github.io/FRANCE_2027/sondages/e2-sondage-elabe-bfmtv-2026-12-12/
 https://tuzilucas.github.io/FRANCE_2027/sondages/f2-ifop-fiducial-2026-12-10/
 https://tuzilucas.github.io/FRANCE_2027/sondages/p2-opinionway-presitrack-v5-2026-12/
@@ -987,6 +990,9 @@ https://tuzilucas.github.io/FRANCE_2027/sondages/p-toluna-harris-rtl-2025-03-31/
 https://tuzilucas.github.io/FRANCE_2027/sondages/p-toluna-harris-challenges-m6-rtl-2024-07/
 https://tuzilucas.github.io/FRANCE_2027/sondages/p-toluna-harris-challenges-2023-09/
 https://tuzilucas.github.io/FRANCE_2027/sondages/p-harris-challenges-2023-04/
+https://tuzilucas.github.io/FRANCE_2027/sondages/h2-ifop-fiducial-2026-12-16-t2/
+https://tuzilucas.github.io/FRANCE_2027/sondages/j2-yougov-huffpost-2026-12-t2/
+https://tuzilucas.github.io/FRANCE_2027/sondages/g2-opinionway-cnews-2026-12-15-t2/
 https://tuzilucas.github.io/FRANCE_2027/sondages/e2-sondage-elabe-bfmtv-2026-12-12-t2/
 https://tuzilucas.github.io/FRANCE_2027/sondages/f2-ifop-fiducial-2026-12-10-t2/
 https://tuzilucas.github.io/FRANCE_2027/sondages/o2-odoxa-public-senat-2026-12-08-t2/
