@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/</loc>
-<lastmod>2026-12-18T07:00:00.000Z</lastmod>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
 <priority>1</priority>
 </url>
 <url>
@@ -32,17 +32,17 @@
 </url>
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/sondages/</loc>
-<lastmod>2026-12-18T06:40:40.589Z</lastmod>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/actualites/</loc>
-<lastmod>2026-12-18T06:34:53.584Z</lastmod>
+<lastmod>2026-12-23T06:34:42.632Z</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/cette-semaine/</loc>
-<lastmod>2026-12-18T07:00:00.000Z</lastmod>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -52,7 +52,7 @@
 </url>
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/nouveautes/</loc>
-<lastmod>2026-12-18T07:00:00.000Z</lastmod>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -114,7 +114,7 @@
 </url>
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/sources/documents/</loc>
-<lastmod>2026-12-18T06:40:40.589Z</lastmod>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
 <priority>0.4</priority>
 </url>
 <url>
@@ -4701,6 +4701,11 @@
 <priority>0.5</priority>
 </url>
 <url>
+<loc>https://tuzilucas.github.io/FRANCE_2027/sondages/s2-toluna-harris-m6-rtl-lexpress-2026-12-21/</loc>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
+<priority>0.5</priority>
+</url>
+<url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/sondages/h2-ifop-fiducial-2026-12-16/</loc>
 <lastmod>2026-12-18T06:40:40.589Z</lastmod>
 <priority>0.5</priority>
@@ -4948,6 +4953,11 @@
 <url>
 <loc>https://tuzilucas.github.io/FRANCE_2027/sondages/p-harris-challenges-2023-04/</loc>
 <lastmod>2026-10-16T16:03:27.811Z</lastmod>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://tuzilucas.github.io/FRANCE_2027/sondages/s2-toluna-harris-m6-rtl-lexpress-2026-12-21-t2/</loc>
+<lastmod>2026-12-23T06:39:59.335Z</lastmod>
 <priority>0.5</priority>
 </url>
 <url>
