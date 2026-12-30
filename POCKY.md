@@ -1,6 +1,11 @@
-# POCKY.md — résumé rapide (24 décembre 2026)
+# POCKY — FRANCE_2027 (30/12/2026)
 
-- **Quoi** : Pièces à l'appui, présidentielle 2027. Site public https://tuzilucas.github.io/FRANCE_2027/ (le site vit ailleurs que dans ce dépôt, qui ne contient que LICENSE + README).
-- **Chiffres vérifiés 22 décembre 2026** : 30 candidatures, 2 555 propositions sourcées, 5 769 documents sources. Revérifier le jour même avant publication.
-- **Avenir** : conversion en observatoire politique après le 1er tour 2027, nom futur non choisi.
-- **Règles** : neutre, sourcé, jamais de sondage comme résultat. Ne pas toucher aux .md existants ni à Claude/Ascendia.
+- **Quoi** : le site public « Pièces à l'appui », présidentielle 2027 : https://tuzilucas.github.io/FRANCE_2027/
+- **Où** : le site construit est sur la branche `gh-pages`. `main` n'a que la documentation. Pas de code source ici.
+- **État** : en ligne, publié le 30/12/2026 (30 candidatures, 2 555 propositions affichées).
+- **Regarder en premier** : le site, puis `docs/ETAT.md`.
+- **Pièges** :
+  - Ne jamais modifier `gh-pages` à la main : tout est écrasé à la publication suivante.
+  - Les chiffres changent : les relire sur le site le jour même.
+  - Neutre et sourcé ; un sondage n'est jamais un résultat.
+  - Dépôt **public** : ne rien y écrire de privé.
