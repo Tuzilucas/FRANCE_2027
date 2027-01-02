@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Olivier Becht, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Olivier Becht ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/olivier-becht.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Olivier Becht : 25 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/olivier-becht/#programme</link><guid isPermaLink="false">prop-olivier-becht-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Sécurité et justice (5), Éducation et enseignement supérieur (4), Santé et protection sociale (4), Institutions et démocratie (3), Énergie et environnement (2), Emploi et salaires (1), Famille et politique démographique (1), Immigration et intégration (1), Numérique, recherche et innovation (1), Retraites (1), Fonction publique et services publics (1), Transports et infrastructures (1)</description></item>
+<item><title>[Candidature] Olivier Becht : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/olivier-becht/#statut</link><guid isPermaLink="false">statut-st-olivier-becht-1</guid><pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate><description>à compter du 2026-09-24</description></item>
+</channel>
+</rss>

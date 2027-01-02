@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Raphaël Glucksmann, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Raphaël Glucksmann ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/raphael-glucksmann.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Raphaël Glucksmann : 30 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/raphael-glucksmann/#programme</link><guid isPermaLink="false">prop-raphael-glucksmann-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Institutions et démocratie (4), Éducation et enseignement supérieur (3), Emploi et salaires (3), Énergie et environnement (3), Pouvoir d'achat et fiscalité (3), Transports et infrastructures (3), Europe et politique étrangère (2), Dette et finances publiques (2), Industrie, réindustrialisation et souveraineté (2), Logement et urbanisme (2), Immigration et intégration (1), Numérique, recherche et innovation (1), Retraites (1)</description></item>
+<item><title>[Programme] Raphaël Glucksmann : 2 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/raphael-glucksmann/#programme</link><guid isPermaLink="false">prop-raphael-glucksmann-2026-10-17</guid><pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate><description>Énergie et environnement (1), Pouvoir d'achat et fiscalité (1)</description></item>
+<item><title>[Programme] Raphaël Glucksmann : 6 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/raphael-glucksmann/#programme</link><guid isPermaLink="false">prop-raphael-glucksmann-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Éducation et enseignement supérieur (2), Autres thèmes émergents (1), Immigration et intégration (1), Pouvoir d'achat et fiscalité (1), Retraites (1)</description></item>
+<item><title>[Candidature] Raphaël Glucksmann : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/raphael-glucksmann/#statut</link><guid isPermaLink="false">statut-st-glucksmann-annonce</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-08-23</description></item>
+<item><title>[Candidature] Raphaël Glucksmann : Candidature investie par un parti</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/raphael-glucksmann/#statut</link><guid isPermaLink="false">statut-st-glucksmann-primaire</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-10-11</description></item>
+</channel>
+</rss>

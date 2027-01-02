@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Sylvain Durif, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Sylvain Durif ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/sylvain-durif.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Sylvain Durif : 5 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/sylvain-durif/#programme</link><guid isPermaLink="false">prop-sylvain-durif-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Autres thèmes émergents (1), Éducation et enseignement supérieur (1), Énergie et environnement (1), Numérique, recherche et innovation (1), Sécurité et justice (1)</description></item>
+<item><title>[Candidature] Sylvain Durif : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/sylvain-durif/#statut</link><guid isPermaLink="false">statut-st-sylvain-durif-1</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-08-23</description></item>
+</channel>
+</rss>

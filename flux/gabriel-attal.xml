@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Gabriel Attal, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Gabriel Attal ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/gabriel-attal.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Gabriel Attal : 60 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/gabriel-attal/#programme</link><guid isPermaLink="false">prop-gabriel-attal-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Éducation et enseignement supérieur (15), Emploi et salaires (8), Dette et finances publiques (8), Numérique, recherche et innovation (5), Immigration et intégration (3), Industrie, réindustrialisation et souveraineté (3), Institutions et démocratie (3), Énergie et environnement (2), Europe et politique étrangère (2), Transports et infrastructures (2), Autres thèmes émergents (1), Économie, entreprises et compétitivité (1), Famille et politique démographique (1), Logement et urbanisme (1), Pouvoir d'achat et fiscalité (1), Retraites (1), Santé et protection sociale (1), Sécurité et justice (1), Fonction publique et services publics (1)</description></item>
+<item><title>[Candidature] Gabriel Attal : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/gabriel-attal/#statut</link><guid isPermaLink="false">statut-st-attal-annonce</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-05-22</description></item>
+</channel>
+</rss>

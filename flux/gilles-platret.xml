@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : Gilles Platret, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de Gilles Platret ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/gilles-platret.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] Gilles Platret : 9 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/gilles-platret/#programme</link><guid isPermaLink="false">prop-gilles-platret-2026-12-07</guid><pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate><description>Immigration et intégration (2), Institutions et démocratie (2), Éducation et enseignement supérieur (1), Emploi et salaires (1), Europe et politique étrangère (1), Dette et finances publiques (1), Sécurité et justice (1)</description></item>
+<item><title>[Candidature] Gilles Platret : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/gilles-platret/#statut</link><guid isPermaLink="false">statut-st-gilles-platret-1</guid><pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate><description>à compter du 2026-10-08</description></item>
+</channel>
+</rss>

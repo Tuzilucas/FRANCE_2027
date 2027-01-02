@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Pièces à l’appui : David Lisnard, mises à jour</title>
+<link>https://tuzilucas.github.io/FRANCE_2027/</link>
+<description>Propositions, procédures judiciaires et statut de candidature de David Lisnard ajoutés au site, chaque élément relié à sa source.</description>
+<language>fr</language>
+<atom:link href="https://tuzilucas.github.io/FRANCE_2027/flux/david-lisnard.xml" rel="self" type="application/rss+xml"/>
+<item><title>[Programme] David Lisnard : 1 proposition ajoutée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/david-lisnard/programme/retraites/</link><guid isPermaLink="false">prop-david-lisnard-2026-12-09</guid><pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate><description>Retraites (1)</description></item>
+<item><title>[Programme] David Lisnard : 2 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/david-lisnard/#programme</link><guid isPermaLink="false">prop-david-lisnard-2026-11-27</guid><pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate><description>Immigration et intégration (1), Sécurité et justice (1)</description></item>
+<item><title>[Programme] David Lisnard : 221 propositions ajoutées</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/david-lisnard/#programme</link><guid isPermaLink="false">prop-david-lisnard-2026-10-16</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>Santé et protection sociale (35), Sécurité et justice (26), Institutions et démocratie (25), Agriculture et alimentation (24), Fonction publique et services publics (21), Éducation et enseignement supérieur (17), Immigration et intégration (15), Logement et urbanisme (12), Emploi et salaires (9), Économie, entreprises et compétitivité (6), Énergie et environnement (6), Retraites (5), Europe et politique étrangère (4), Industrie, réindustrialisation et souveraineté (4), Numérique, recherche et innovation (4), Dette et finances publiques (3), Pouvoir d'achat et fiscalité (3), Famille et politique démographique (1), Transports et infrastructures (1)</description></item>
+<item><title>[Candidature] David Lisnard : Candidature annoncée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/david-lisnard/#statut</link><guid isPermaLink="false">statut-st-lisnard-annonce</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-03-31</description></item>
+<item><title>[Candidature] David Lisnard : Candidature envisagée</title><link>https://tuzilucas.github.io/FRANCE_2027/candidats/david-lisnard/#statut</link><guid isPermaLink="false">statut-st-lisnard-intention</guid><pubDate>Fri, 16 Oct 2026 12:00:00 GMT</pubDate><description>à compter du 2026-01-01</description></item>
+</channel>
+</rss>
